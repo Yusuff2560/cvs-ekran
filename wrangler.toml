@@ -1,0 +1,13 @@
+name = "cvs-ekran"
+compatibility_date = "2026-12-08"
+pages_build_output_dir = "./out"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "cengeltv-db"
+database_id = "PASTE_D1_DATABASE_ID_HERE"
+migrations_dir = "migrations"
+
+[[r2_buckets]]
+binding = "MEDIA"
+bucket_name = "cengeltv-media"

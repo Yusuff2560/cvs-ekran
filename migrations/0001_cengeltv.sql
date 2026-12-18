@@ -1,0 +1,9 @@
+CREATE TABLE IF NOT EXISTS app_state (
+  id INTEGER PRIMARY KEY CHECK (id = 1),
+  data TEXT NOT NULL
+);
+
+CREATE TABLE IF NOT EXISTS screen_seen (
+  screen_id TEXT PRIMARY KEY,
+  seen_at INTEGER NOT NULL
+);

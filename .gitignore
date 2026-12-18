@@ -1,0 +1,14 @@
+node_modules
+.next
+out
+data/db.json
+data/uploads
+.env*.local
+.dev.vars
+.dev.vars.*
+!.dev.vars.example
+.env
+.env.*
+.vercel
+.wrangler
+*.tsbuildinfo

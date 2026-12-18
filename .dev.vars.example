@@ -1,0 +1,3 @@
+# Yerelde wrangler pages dev kullanırken kopyalayıp .dev.vars olarak doldurun.
+ADMIN_PASSWORD=yerel-test-sifresi
+AUTH_SECRET=uzun-rastgele-bir-deger
